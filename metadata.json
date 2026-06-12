@@ -1,0 +1,6 @@
+{
+  "name": "InkMark AI",
+  "description": "An AI-powered subjective and objective test paper checker designed for teachers to grade an entire class in one pass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
